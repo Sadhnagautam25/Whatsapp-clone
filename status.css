@@ -1,0 +1,83 @@
+
+.display-chat1{
+   flex-grow: 1;
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ background:url(/Whatsapp-clone/Asset/status\ background.png);
+ background-size: contain;
+
+}
+
+.wtts-contact{
+  padding-inline: 20px;
+}
+
+.wtts-contact-head{
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding-inline: 10px;
+
+}
+
+.wtts-contact-head-left p{
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.wtts-contact-head-right{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.wtts-contact-head-right i{
+  font-size: 20px;
+}
+
+
+#status1{
+  background: url(/Whatsapp-clone/Asset/profile.jpeg);
+  background-size: cover;
+  background-position: center;
+
+}
+
+#status2{
+  background: url(/Whatsapp-clone/Asset/shilpa.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#status3{
+  background: url(/Whatsapp-clone/Asset/reema.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#status4{
+  background: url(/Whatsapp-clone/Asset/anjii.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#status5{
+  background: url(/Whatsapp-clone/Asset/adii.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#status6{
+  background: url(/Whatsapp-clone/Asset/aakash.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.stts{
+  border: 4px solid #29ce58;
+
+}

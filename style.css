@@ -1,0 +1,487 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a{
+  text-decoration: none;
+}
+#wtts-first-page{
+max-width: 100vw;
+height: 100vh;
+display: flex;
+
+}
+
+.left-navbar{
+  height: 100%;
+  flex-basis: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f7f5f3;
+  cursor: pointer;
+
+}
+
+.wtts-contact{
+ height: 100%;
+ flex-basis: 30%;
+ background-color: #ffffff;
+ border: 2px solid rgb(234, 231, 231);
+}
+
+.top-navbar{
+  
+  flex-basis: 30%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  border-bottom: 1px solid rgb(199, 198, 198);
+  
+}
+
+.mess{
+  display: flex;
+  margin-left: 20px;
+  
+}
+.mess p{
+ border-radius: 50%;
+ padding: 0px 5px ;
+ background-color: #1daa61;
+ color: white;
+ position: relative;
+ bottom: 18px;
+ right: 8px;
+ 
+
+}
+
+.top{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  background: url(/Whatsapp-clone/Asset/meta\ AI.webp);
+  background-size: cover;
+ 
+}
+
+.top-navbar i{
+  font-size: 23px;
+  color: rgb(91, 91, 91);
+  
+}
+
+.bottom{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.profile-img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  background: url(/Whatsapp-clone/Asset/profile.jpeg);
+  background-size: cover;
+  margin-top: 10px;
+}
+
+.bottom-navbar{
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  gap: 10px;
+}
+
+.bottom-navbar i{
+    font-size: 23px;
+  color: rgb(91, 91, 91);
+}
+
+.wtts-head-sec{
+  width: 100%;
+  height: 20%;
+   background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 10px;
+  justify-content: space-between;
+
+}
+
+.wtts-head-top-sec{
+  width: 100%;
+  flex-basis: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+  color: #1daa61;
+}
+
+.mess-contact{
+  width: 40%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding-right: 20px;
+  gap: 30px;
+  
+}
+
+.mess-contact i{
+  font-size: 23px;
+  color: rgb(43, 42, 42);
+  
+
+}
+
+.wtts-main-top-sec{
+  width: 100%;
+  flex-basis: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f5f4;
+  border-radius: 20px;
+  color: rgb(164, 164, 164);
+
+}
+
+.wtts-main-top-sec input{
+  width: 90%;
+  height: 100%;
+  font-size: 15px;
+  padding-left: 10px;
+  border: none;
+  background-color: #f6f5f4;
+ outline: none;
+  
+}
+
+
+.wtts-main-top-sec:hover{
+  border: 2px solid lightgray;
+}
+
+.wtts-footer-top-sec{
+  width: 100%;
+  flex-basis: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  gap: 20px;
+}
+
+.wtts-footer-top-sec a{
+  border: 2px solid lightgray;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-align: center;
+  color: gray;
+}
+
+.wtts-footer-top-sec a:hover{
+  background-color: rgb(244, 243, 243);
+}
+
+.wtts-footer-top-sec a:nth-child(1){
+  background-color: #d9fdd3;
+}
+
+/* display-chat-sec */
+
+.display-chat{
+ flex-grow: 1;
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ background: linear-gradient(rgb(245, 241, 235, 0.6), rgb(244, 235, 222, 0.6)),url(/Whatsapp-clone/Asset/wtts\ background\ image.jpg);
+ background-size: contain;
+
+}
+.display-chat-top-sec{
+flex-basis: 60px;
+width: 100%;
+background-color: #fff;
+display: flex;
+justify-content: space-between;
+padding-inline: 20px;
+align-items: center;
+box-shadow: 0 0 5px rgb(188, 188, 188);
+
+
+}
+
+.display-chat-top-sec-left{
+  width: 20%;
+  height: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+
+
+  
+}
+
+.profile-chat{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  background: url(/Whatsapp-clone/Asset/rummy.png);
+  background-size: cover;
+  border: 1px solid lightgrey;
+
+  
+}
+
+.display-chat-top-sec-right{
+  width: 20%;
+  height: 100%;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: end;
+  padding-right: 10px;
+  font-size: 20px;
+  color: rgb(105, 105, 105);
+ 
+
+}
+
+.display-chat-middle-sec{
+  width: 100%;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+
+}
+
+.card{
+  width: 330px;
+  height: 350px;
+  background-color: #ffffff;
+  border: 4px solid white;
+  border-radius: 5px;
+  color: rgb(85, 84, 84);
+  padding: 2px;
+  align-self: self-start;
+  margin-left: 55px;
+}
+
+.img-sec{
+  width: 100%;
+  height: 50%;
+  background: url(/Whatsapp-clone/Asset/free\ cash\ image.jpg);
+  background-size: cover;
+  border-radius: 5px;
+  
+}
+
+.card-text{
+  font-size: 14px;
+}
+
+.otp{
+  width: 100%;
+  display: flex;
+  font-size: 13px;
+  justify-content: space-between;
+  padding-block: 10px;
+}
+
+.login-sec{
+  height: 40px;
+  display: flex;
+  justify-content:center ;
+  align-items: center;
+  gap: 10px;
+ 
+}
+
+.login-sec a{
+   color: #1b8755;
+}
+
+.login-sec i{
+   color: #1b8755;
+}
+
+.white{
+ background-color: #fcfcfc;
+ padding: 5px;
+ font-size: 13px;
+ border-radius: 8px;
+ color: rgb(97, 97, 97);
+}
+
+.date{
+ background-color: #fcfcfc;
+ font-weight: 600;
+ padding: 4px;
+ font-size: 13px;
+ margin-block: 20px;
+  border-radius: 8px;
+   color: rgb(97, 97, 97);
+}
+
+.blue{
+  font-size: 13px;
+  padding: 10px 20px;
+  height: 60px;
+  background-color: #cbf2ee;
+   border-radius: 8px;
+ color: rgb(97, 97, 97);
+ text-align: center;
+ margin-bottom: 15px;
+}
+
+.chat-typg{
+  width: 98%;
+  height: 55px;
+  margin-top: 18px;
+  background-color: #fff;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+ justify-content: space-around;
+ border-radius: 30px;
+}
+
+.chat-typg i{
+  font-size: 20px;
+}
+
+.Search{
+  flex-basis: 85%;
+  height: 100%;
+  background-color: #1b8755;
+}
+
+.Search input{
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+
+}
+
+.wtts-body-sec{
+  height: 80%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+}
+
+.send-mess-sec{
+  width: 100%;
+  height: 75px;
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pic{
+  width: 10%;
+  height: 10%;
+  padding: 25px;
+  border-radius: 50%;
+  
+}
+#pic1{
+  background: url(/Whatsapp-clone/Asset/sanju.png);
+  background-size: cover;
+}
+
+#pic2{
+ 
+  background: url(/Whatsapp-clone/Asset/mamu.png);
+   background-size: cover;
+}
+
+#pic3{
+   background: url(/Whatsapp-clone/Asset/profile.jpeg);
+   background-size: cover;
+}
+#pic4{
+   background: url(/Whatsapp-clone/Asset/radhe.png);
+   background-size: cover;
+}
+#pic5{
+   background: url(/Whatsapp-clone/Asset/dharvant.png);
+   background-size: cover;
+}
+#pic6{
+   background: url(/Whatsapp-clone/Asset/num.png);
+   background-size: cover;
+}
+#pic7{
+   background: url(/Whatsapp-clone/Asset/aakash.png);
+   background-size: cover;
+}
+#pic8{
+   background: url(/Whatsapp-clone/Asset/parshant.png);
+   background-size: cover;
+}
+#pic9{
+   background: url(/Whatsapp-clone/Asset/rummy.png);
+   background-size: cover;
+}
+#pic10{
+   background: url(/Whatsapp-clone/Asset/aakash.png);
+   background-size: cover;
+}
+#pic11{
+   background: url(/Whatsapp-clone/Asset/parshant.png);
+   background-size: cover;
+}
+#pic12{
+   background: url(/Whatsapp-clone/Asset/rummy.png);
+   background-size: cover;
+}
+
+
+.name{
+  flex-grow: 1;
+}
+
+.name-top{
+  display: flex;
+  justify-content: space-between;
+}
+
+.name p{
+  color: rgb(102, 102, 102);
+  font-size: 12px;
+}
+
+.name-bottom{
+    color: rgb(102, 102, 102);
+  font-size: 14px;
+}

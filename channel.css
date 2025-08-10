@@ -1,0 +1,94 @@
+.display-chat2{
+   flex-grow: 1;
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ background:url(/Whatsapp-clone/Asset/channel\ cover.png);
+ background-size: contain;
+
+}
+
+#channel1{
+    background: url(/Whatsapp-clone/Asset/duo.png);
+  background-size: cover;
+  background-position: center;
+}
+
+
+#channel2{
+    background: url(/Whatsapp-clone/Asset/wtts.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#channel3{
+    background: url(/Whatsapp-clone/Asset/parshant.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#channel4{
+    background: url(/Whatsapp-clone/Asset/krishn.png);
+  background-size: cover;
+  background-position: center;
+}
+
+#channel5{
+    background: url(/Whatsapp-clone/Asset/VTU.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.follow-btn{
+  border: 2px solid rgb(141, 219, 141);
+  padding: 6px 20px;
+  border-radius: 20px;
+  color: green;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+
+.follow-btn:hover{
+  background-color: rgb(8, 123, 8);
+  color: white;
+  border: none;
+}
+
+.channel-heading{
+  width: 100%;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#heading{
+  font-size: 20px;
+}
+
+#hdy2{
+ font-size: 18px;
+ color: gray;
+}
+
+.follow-channel{
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn{
+  width: 35%;
+  height: 100%;
+  background-color: rgb(8, 123, 8);
+  color: white;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+
+
+}
